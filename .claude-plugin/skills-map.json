@@ -207,6 +207,10 @@
         "title-generation": {
           "displayName": "Title Generation",
           "summary": "Generate optimized YouTube video titles"
+        },
+        "title-ideation": {
+          "displayName": "Title Ideation",
+          "summary": "Generate a YouTube title shortlist using two parallel lenses (topic-based and pattern-based) from recent competitor uploads"
         }
       }
     },
